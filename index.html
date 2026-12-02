@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>株式会社アステルゲームス | 2028年卒 採用サイト</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Dynamic Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav aria-label="メインナビゲーション">
+        <a class="logo" href="#top" aria-label="ASTEL GAMES 2028 トップページ">
+            <img src="./photo/astel game logo.png" alt="ASTEL GAMES 2028">
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">コンセプト</a></li>
+            <li><a href="#company">会社概要</a></li>
+            <li><a href="#environment">リアルな環境</a></li>
+            <li><a href="#positions">募集職種</a></li>
+            <li><a href="#entry" class="nav-btn" data-open-modal>エントリー</a></li>
+        </ul>
+    </nav>
+    <!-- Hero Section -->
+    <header class="hero" id="top">
+        <span class="hero-badge">2028年卒 採用特設サイト</span>
+        <h1>若手クリエイターが成長できる<br><span>リアルな環境</span>を君へ。</h1>
+        <p>若手クリエイターが成長できるリアルな環境を伝え、デザイナー・エンジニアを目指す方との出会いをつくります。</p>
+        <div class="hero-actions">
+            <a href="#about" class="btn-secondary">詳細を見る</a>
+        </div>
+        <div class="game-preview">
+            <div class="game-preview-bar">
+                <span class="game-preview-title">ASTEL ARCADE <span>● LIVE DEMO</span></span>
+                <span class="game-score">SCORE <strong id="gameScore">0000</strong></span>
+            </div>
+            <canvas id="gameCanvas" width="900" height="300" tabindex="0" role="img" aria-label="操作できる宇宙シューティングゲームのデモ。マウスやタッチ、矢印キーで宇宙船を動かせます。"></canvas>
+            <p class="game-hint">マウス・タッチ、または矢印キー / WASD で宇宙船を操作</p>
+        </div>
+    </header>
+
+    <!-- Concept Section -->
+    <section id="about" class="container">
+        <h2>コンセプト</h2>
+        <p class="section-subtitle">私たちが目指す、2028年卒採用のあり方</p>
+        
+        <div class="grid-2">
+            <div class="card-box">
+                <h3>解決する課題</h3>
+                <p>「本当に成長できる環境が見えない」「入社後のギャップが不安」そんな学生の悩みに向き合います。</p>
+                <p>若手クリエイターが成長できる環境や、実際の仕事内容が伝わる採用サイトを目指します。</p>
+            </div>
+            <div class="card-box">
+                <h3>求める人物像</h3>
+                <p>・ゲームやものづくりに興味がある方</p>
+                <p>・デザインまたはエンジニアリングに挑戦したい方</p>
+                <p>・チームで学びながら成長したい方</p>
+            </div>
+        </div>
+        <figure class="concept-photo">
+            <button class="photo-open-button" type="button" aria-label="コンセプト写真を拡大">
+                <img src="./photo/game4.jpg" alt="ゲーム制作スタジオで、メンバーが画面を見ながらアイデアを話し合う様子" loading="lazy">
+            </button>
+            <figcaption>アイデアを出し合い、チームでゲームを形にしていきます。</figcaption>
+        </figure>
+    </section>
+
+    <!-- Company Overview Section -->
+    <section id="company" class="container">
+        <h2>会社概要</h2>
+        <p class="section-subtitle">ゲームづくりに取り組む、アステルゲームスの現場</p>
+        <div class="company-intro card-box">
+            <h3>株式会社アステルゲームス</h3>
+            <p>企画・デザイン・エンジニアリング。それぞれの視点を持つメンバーが協力し、遊ぶ人に届くゲーム体験をつくっています。</p>
+        </div>
+        <div class="company-photo-grid">
+            <figure class="photo-card">
+                <button class="photo-open-button" type="button" aria-label="会社概要の写真1を拡大">
+                    <img src="./photo/game5.jpg" alt="ゲームの世界観や画面を見ながら制作について相談するメンバー" loading="lazy">
+                </button>
+                <figcaption>ゲームのアイデアを、チームで具体化。</figcaption>
+            </figure>
+            <figure class="photo-card">
+                <button class="photo-open-button" type="button" aria-label="会社概要の写真2を拡大">
+                    <img src="./photo/game6.jpg" alt="ゲーム開発スタジオで、メンバーが企画やデザインを進める様子" loading="lazy">
+                </button>
+                <figcaption>デザインと技術が交わる制作環境。</figcaption>
+            </figure>
+            <figure class="photo-card">
+                <button class="photo-open-button" type="button" aria-label="会社概要の写真3を拡大">
+                    <img src="./photo/game7.jpg" alt="アステルゲームスのスタジオで、メンバーがゲーム画面を見ながら話し合う様子" loading="lazy">
+                </button>
+                <figcaption>一緒に考え、より良い遊びをつくる。</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- Environment Section -->
+    <section id="environment" class="container" style="background: rgba(255,255,255,0.01);">
+        <h2>成長環境の特長</h2>
+        <p class="section-subtitle">アステルゲームスで得られるキャリアの醍醐味</p>
+        
+        <div class="grid-2">
+            <div class="card-box">
+                <h3>01. 実際の制作プロセスを知る</h3>
+                <p>企画から実装まで、ゲームができるまでの仕事や職種ごとの役割を紹介します。</p>
+            </div>
+            <div class="card-box">
+                <h3>02. チームで成長する</h3>
+                <p>デザイナーとエンジニアが協力してつくる環境を伝え、入社後の働き方をイメージできる情報を届けます。</p>
+            </div>
+        </div>
+        <div class="photo-gallery">
+            <h3>ゲームづくりの世界</h3>
+            <div class="photo-grid">
+                <figure class="photo-card">
+                    <button class="photo-open-button" type="button" aria-label="ゲーム制作の写真1を拡大">
+                        <img src="./photo/game1.jpg" alt="ネオンカラーのスタジオで、開発者がゲームのコードを書く様子" loading="lazy">
+                    </button>
+                    <figcaption>コードから、遊べる体験をつくる。</figcaption>
+                </figure>
+                <figure class="photo-card">
+                    <button class="photo-open-button" type="button" aria-label="ゲーム制作の写真2を拡大">
+                        <img src="./photo/game2.jpg" alt="ゲームの企画について、メンバーがテーブルを囲んで打ち合わせる様子" loading="lazy">
+                    </button>
+                    <figcaption>アイデアを持ち寄る企画ミーティング。</figcaption>
+                </figure>
+                <figure class="photo-card">
+                    <button class="photo-open-button" type="button" aria-label="ゲーム制作の写真3を拡大">
+                        <img src="./photo/game3.jpg" alt="複数の開発メンバーがゲーム画面を見ながら制作する様子" loading="lazy">
+                    </button>
+                    <figcaption>職種を越えて、チームでゲームをつくる。</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Positions Section -->
+    <section id="positions" class="container">
+        <h2>募集職種</h2>
+        <p class="section-subtitle">デザイナー・エンジニアを募集しています</p>
+
+        <div class="position-tabs" role="tablist" aria-label="募集職種">
+            <button class="tab-btn active" id="designerTab" type="button" role="tab" aria-selected="true" aria-controls="designer" data-role-tab="designer">UI/UXデザイナー</button>
+            <button class="tab-btn" id="engineerTab" type="button" role="tab" aria-selected="false" aria-controls="engineer" data-role-tab="engineer" tabindex="-1">ゲームソフトウェアエンジニア</button>
+        </div>
+
+        <div id="designer" class="position-content active card-box" role="tabpanel" aria-labelledby="designerTab">
+            <h3>UI/UXデザイナー職</h3>
+            <p>ゲームの画面や操作性をデザインし、プレイヤーにとってわかりやすく魅力的な体験づくりに取り組みます。</p>
+            <ul class="spec-list">
+                <li><span>対象学年</span><span>2028年卒業予定の方</span></li>
+                <li><span>主な業務</span><span>UI/UXデザイン・体験設計</span></li>
+                <li><span>勤務時間（想定）</span><span>10:00～19:00（休憩1時間、実働8時間）</span></li>
+                <li><span>給与（想定）</span><span>月給250,000円（時間外手当別途支給）</span></li>
+                <li><span>応募条件</span><span>詳細は採用情報の確定後に掲載します</span></li>
+            </ul>
+        </div>
+
+        <div id="engineer" class="position-content card-box" role="tabpanel" aria-labelledby="engineerTab" hidden>
+            <h3>ゲームソフトウェアエンジニア職</h3>
+            <p>ゲームの機能を設計・実装し、アイデアを遊べる体験へと形にします。</p>
+            <ul class="spec-list">
+                <li><span>対象学年</span><span>2028年卒業予定の方</span></li>
+                <li><span>主な業務</span><span>ゲーム機能の設計・実装</span></li>
+                <li><span>勤務時間（想定）</span><span>10:00～19:00（休憩1時間、実働8時間）</span></li>
+                <li><span>給与（想定）</span><span>月給250,000円（時間外手当別途支給）</span></li>
+                <li><span>応募条件</span><span>詳細は採用情報の確定後に掲載します</span></li>
+            </ul>
+        </div>
+        <p class="recruiting-note">勤務時間・給与は想定条件です。勤務地・応募資格などを含む正式な募集要項は、確定後に改めて掲載します。</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-entry">
+            <a href="#entry" class="btn-primary" data-open-modal>今すぐエントリー</a>
+        </div>
+        <p>&copy; 2028 Astel Games Inc. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Application Modal -->
+    <div class="modal-overlay" id="modalOverlay" hidden aria-hidden="true">
+        <section class="modal" id="entry" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+            <button class="close-modal" type="button" aria-label="フォームを閉じる" data-close-modal>&times;</button>
+            <h2 id="modalTitle">エントリーフォーム</h2>
+            <p class="modal-intro">必要事項を入力してください。入力内容はこのデモページから送信されません。</p>
+            
+            <form id="entryForm">
+                <div class="form-group">
+                    <label for="applicantName">お名前 (フルネーム)</label>
+                    <input id="applicantName" name="name" type="text" autocomplete="name" required placeholder="例：山田 太郎">
+                </div>
+                <div class="form-group">
+                    <label for="applicantEmail">メールアドレス</label>
+                    <input id="applicantEmail" name="email" type="email" autocomplete="email" required placeholder="taro.yamada@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="applicantRole">希望職種</label>
+                    <select id="applicantRole" name="role" required>
+                        <option value="">選択してください</option>
+                        <option value="UI/UXデザイナー職">UI/UXデザイナー職</option>
+                        <option value="ゲームソフトウェアエンジニア職">ゲームソフトウェアエンジニア職</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="applicantMessage">自己PR・意気込み</label>
+                    <textarea id="applicantMessage" name="message" rows="4" placeholder="あなたの情熱やこれまでの制作物について教えてください"></textarea>
+                </div>
+                <button type="submit" class="btn-primary submit-btn">入力内容を確認</button>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                <p class="form-note">このフォームはデモです。入力内容は送信・保存されません。</p>
+            </form>
+        </section>
+    </div>
+
+    <dialog class="photo-viewer" id="photoViewer" aria-label="写真の拡大表示">
+        <button class="photo-viewer-close" type="button" aria-label="写真を閉じる">&times;</button>
+        <figure>
+            <img id="photoViewerImage" alt="">
+            <figcaption id="photoViewerCaption"></figcaption>
+        </figure>
+    </dialog>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
